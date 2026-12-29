@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raja Rani Chor Police</title>
+    <link rel="stylesheet" href="Game1.css">
+</head>
+<body>
+    <h1>👑 Royal Treasues 👑</h1>
+    <p>Welcome to the Royal Game!</p>
+
+    <button id="play">Play Game</button>
+    <button id="decide">Decide</button>
+
+    <h2>📜 Game Scoreboard</h2>
+
+    <div id="message"></div>
+
+    <div id="decisionBox">
+    <select id="playerChoice">
+        <option value="">Choose Player</option>
+        <option value="1">Computer 1</option>
+        <option value="2">Computer 2</option>
+        <option value="3">Computer 3</option>
+    </select>
+
+    <button id="submit">Submit Decision</button>
+    </div>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Round</th>
+                <th>You</th>
+                <th>Computer 1</th>
+                <th>Computer 2</th>
+                <th>Computer 3</th>
+            </tr>
+        </thead>
+        <tbody id="Scoreboard">
+        </tbody>
+    </table>
+
+    <button id="total">Total Gold</button>
+
+    <div id="goldLedger" style="display: none;">
+        <h2>🏆 Gold Leader 🏆</h2>
+
+        <table border="1">
+            <thead>
+                <tr>
+                <th>Winning Position</th>
+                <th>Player</th>
+                <th>Total Gold</th>
+                </tr>
+            </thead>
+            <tbody id="goldResults">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="Game1.js"></script>
+</body>
+</html>
